@@ -1,0 +1,51 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2000-2026 Kitware, Inc. and Contributors
+# This file is distributed under the same license as the CMake package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CMake master\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 17:49+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../generator/Visual Studio 18 2026.rst:2
+msgid "Visual Studio 18 2026"
+msgstr ""
+
+#: ../../../generator/Visual Studio 18 2026.rst:6
+msgid "Generates Visual Studio 18 (VS 2026) project files."
+msgstr ""
+
+#: ../../../generator/Visual Studio 18 2026.rst:9
+msgid "Toolset Selection"
+msgstr ""
+
+#: ../../../generator/include/VS_TOOLSET_DEFAULT.rst:1
+msgid ""
+"The |VS_TOOLSET_DEFAULT| toolset that comes with |VS_VERSION| is selected by "
+"default.  The :variable:`CMAKE_GENERATOR_TOOLSET` option may be set, perhaps "
+"via the :option:`cmake -T` option, to specify another toolset."
+msgstr ""
+
+#: ../../../generator/include/VS_TOOLSET_DEFAULT.rst:5
+msgid ""
+"By default this generator uses the 64-bit variant of the host tools on x64 "
+"hosts and the 32-bit variant otherwise.  See "
+"the :variable:`CMAKE_VS_PLATFORM_TOOLSET_HOST_ARCHITECTURE` for more details."
+msgstr ""
+
+#: ../../../generator/Visual Studio 18 2026.rst:17
+msgid "See Also"
+msgstr ""
+
+#: ../../../generator/Visual Studio 18 2026.rst:19
+msgid ":ref:`Visual Studio Generators`"
+msgstr ""
